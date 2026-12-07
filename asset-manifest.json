@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "./static/css/main.1a609f4f.css",
-    "main.js": "./static/js/main.f3705246.js",
+    "main.js": "./static/js/main.722ee462.js",
     "static/media/caveat-latin-500-normal.woff": "./static/media/caveat-latin-500-normal.9f8525964b1de24b35a2.woff",
     "static/media/caveat-latin-700-normal.woff": "./static/media/caveat-latin-700-normal.3b6673507e41bcc82487.woff",
     "static/media/caveat-cyrillic-500-normal.woff": "./static/media/caveat-cyrillic-500-normal.f7b81508ecb743c1bd68.woff",
@@ -33,10 +33,10 @@
     "static/media/josefin-sans-vietnamese-400-normal.woff2": "./static/media/josefin-sans-vietnamese-400-normal.7147857192e51c5b5ddf.woff2",
     "index.html": "./index.html",
     "main.1a609f4f.css.map": "./static/css/main.1a609f4f.css.map",
-    "main.f3705246.js.map": "./static/js/main.f3705246.js.map"
+    "main.722ee462.js.map": "./static/js/main.722ee462.js.map"
   },
   "entrypoints": [
     "static/css/main.1a609f4f.css",
-    "static/js/main.f3705246.js"
+    "static/js/main.722ee462.js"
   ]
 }

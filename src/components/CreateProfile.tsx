@@ -121,7 +121,7 @@ const CreateProfile: React.FC<Props> = ({ users, onCreated, onBack }) => {
       <button type="button" className="button-74 wide" onClick={create} disabled={busy}>
         {busy ? 'Saving...' : 'Make my profile!!!!!'}
       </button>
-      <p className="muted center small">Forget your code later? Ask {ORGANIZER} and she'll reset it.</p>
+      <p className="muted center small">Forget your code later? Tell Aaku!</p>
     </div>
   );
 };

@@ -1,10 +1,42 @@
 {
   "files": {
-    "main.js": "./static/js/main.ace4b286.js",
+    "main.css": "./static/css/main.1a609f4f.css",
+    "main.js": "./static/js/main.f3705246.js",
+    "static/media/caveat-latin-500-normal.woff": "./static/media/caveat-latin-500-normal.9f8525964b1de24b35a2.woff",
+    "static/media/caveat-latin-700-normal.woff": "./static/media/caveat-latin-700-normal.3b6673507e41bcc82487.woff",
+    "static/media/caveat-cyrillic-500-normal.woff": "./static/media/caveat-cyrillic-500-normal.f7b81508ecb743c1bd68.woff",
+    "static/media/caveat-cyrillic-700-normal.woff": "./static/media/caveat-cyrillic-700-normal.fbbe5056b151f58a277d.woff",
+    "static/media/caveat-latin-700-normal.woff2": "./static/media/caveat-latin-700-normal.67b3af8662f4936e7023.woff2",
+    "static/media/caveat-latin-500-normal.woff2": "./static/media/caveat-latin-500-normal.4f6df04f9ddfb5cf262e.woff2",
+    "static/media/caveat-cyrillic-500-normal.woff2": "./static/media/caveat-cyrillic-500-normal.4855ac8f084889e43b7a.woff2",
+    "static/media/caveat-cyrillic-700-normal.woff2": "./static/media/caveat-cyrillic-700-normal.3a4299eb5a069003aaa2.woff2",
+    "static/media/caveat-cyrillic-ext-500-normal.woff": "./static/media/caveat-cyrillic-ext-500-normal.a5678a338b057d45fd5f.woff",
+    "static/media/caveat-cyrillic-ext-700-normal.woff": "./static/media/caveat-cyrillic-ext-700-normal.98ef5acbab8e2e3fdb9a.woff",
+    "static/media/caveat-cyrillic-ext-500-normal.woff2": "./static/media/caveat-cyrillic-ext-500-normal.a7f2c9dffb3599b04a31.woff2",
+    "static/media/caveat-cyrillic-ext-700-normal.woff2": "./static/media/caveat-cyrillic-ext-700-normal.ded58563eb34bae65101.woff2",
+    "static/media/caveat-latin-ext-500-normal.woff": "./static/media/caveat-latin-ext-500-normal.acd13592609d000c7152.woff",
+    "static/media/caveat-latin-ext-700-normal.woff": "./static/media/caveat-latin-ext-700-normal.e91d5b3f6ddedd37a95e.woff",
+    "static/media/berky.ttf": "./static/media/berky.b933868db5a8a4a59495.ttf",
+    "static/media/caveat-latin-ext-500-normal.woff2": "./static/media/caveat-latin-ext-500-normal.e9e8da9833921fb802f2.woff2",
+    "static/media/caveat-latin-ext-700-normal.woff2": "./static/media/caveat-latin-ext-700-normal.df89bc8acec572266f78.woff2",
+    "static/media/josefin-sans-latin-400-normal.woff": "./static/media/josefin-sans-latin-400-normal.6083afc3e08bf4bf5c02.woff",
+    "static/media/josefin-sans-latin-600-normal.woff": "./static/media/josefin-sans-latin-600-normal.109ae5ce948f4d2564b9.woff",
+    "static/media/josefin-sans-latin-ext-600-normal.woff": "./static/media/josefin-sans-latin-ext-600-normal.9a6966d6850030787e2d.woff",
+    "static/media/josefin-sans-latin-ext-400-normal.woff": "./static/media/josefin-sans-latin-ext-400-normal.3b0f5ca86f60691e2106.woff",
+    "static/media/josefin-sans-latin-400-normal.woff2": "./static/media/josefin-sans-latin-400-normal.237687e1054302c852a8.woff2",
+    "static/media/josefin-sans-latin-600-normal.woff2": "./static/media/josefin-sans-latin-600-normal.2de5a38a3bd26db193db.woff2",
+    "static/media/josefin-sans-latin-ext-600-normal.woff2": "./static/media/josefin-sans-latin-ext-600-normal.5c071fcc9800d28c25dd.woff2",
+    "static/media/josefin-sans-latin-ext-400-normal.woff2": "./static/media/josefin-sans-latin-ext-400-normal.13f3dacc67f5f68a90e6.woff2",
+    "static/media/josefin-sans-vietnamese-600-normal.woff": "./static/media/josefin-sans-vietnamese-600-normal.dc41b9d2c61daba17bf2.woff",
+    "static/media/josefin-sans-vietnamese-400-normal.woff": "./static/media/josefin-sans-vietnamese-400-normal.6963ded61b9ac54dce9d.woff",
+    "static/media/josefin-sans-vietnamese-600-normal.woff2": "./static/media/josefin-sans-vietnamese-600-normal.0f4eaac855aaea612329.woff2",
+    "static/media/josefin-sans-vietnamese-400-normal.woff2": "./static/media/josefin-sans-vietnamese-400-normal.7147857192e51c5b5ddf.woff2",
     "index.html": "./index.html",
-    "main.ace4b286.js.map": "./static/js/main.ace4b286.js.map"
+    "main.1a609f4f.css.map": "./static/css/main.1a609f4f.css.map",
+    "main.f3705246.js.map": "./static/js/main.f3705246.js.map"
   },
   "entrypoints": [
-    "static/js/main.ace4b286.js"
+    "static/css/main.1a609f4f.css",
+    "static/js/main.f3705246.js"
   ]
 }

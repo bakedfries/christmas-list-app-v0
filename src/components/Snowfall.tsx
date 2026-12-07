@@ -1,41 +1,41 @@
-import React, { useEffect, useState } from 'react';
+import React, { useMemo } from 'react';
 
+// Background snow. Sits behind every screen (z-index 0) and never catches taps.
+// Flake positions are picked once so re-renders don't reshuffle them.
+// Turned off for anyone with "reduce motion" on (see .snow in styles.css).
 const Snowfall: React.FC = () => {
-  const [flakes, setFlakes] = useState<number[]>([]);
-
-  useEffect(() => {
-    // Generate static flakes to avoid constant re-renders causing perf issues
-    setFlakes(Array.from({ length: 50 }, (_, i) => i));
-  }, []);
+  const flakes = useMemo(
+    () =>
+      Array.from({ length: 45 }, (_, i) => ({
+        id: i,
+        left: Math.random() * 100,
+        size: 3 + Math.random() * 5,
+        duration: 9 + Math.random() * 12,
+        delay: -Math.random() * 20,
+        drift: (Math.random() - 0.5) * 60,
+        gold: i % 5 === 0,
+      })),
+    [],
+  );
 
   return (
-    <div className="fixed inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
-      {flakes.map((i) => {
-        const left = Math.random() * 100;
-        const duration = 5 + Math.random() * 10;
-        const delay = Math.random() * 5;
-        
-        return (
-          <div
-            key={i}
-            className="absolute top-[-10px] text-white opacity-60"
-            style={{
-              left: `${left}%`,
-              animation: `fall ${duration}s linear ${delay}s infinite`,
-              fontSize: `${Math.random() * 10 + 10}px`
-            }}
-          >
-            ❄
-          </div>
-        );
-      })}
-      <style>{`
-        @keyframes fall {
-          0% { transform: translateY(-10vh) translateX(0px) rotate(0deg); opacity: 0; }
-          10% { opacity: 0.8; }
-          100% { transform: translateY(110vh) translateX(20px) rotate(360deg); opacity: 0; }
-        }
-      `}</style>
+    <div className="snow" aria-hidden="true">
+      {flakes.map((f) => (
+        <span
+          key={f.id}
+          className={f.gold ? 'flake gold' : 'flake'}
+          style={
+            {
+              left: `${f.left}%`,
+              width: f.size,
+              height: f.size,
+              animationDuration: `${f.duration}s`,
+              animationDelay: `${f.delay}s`,
+              '--drift': `${f.drift}px`,
+            } as React.CSSProperties
+          }
+        />
+      ))}
     </div>
   );
 };

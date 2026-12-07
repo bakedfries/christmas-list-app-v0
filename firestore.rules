@@ -1,0 +1,44 @@
+rules_version = '2';
+
+// North Pole Lists, family edition.
+// There are no real logins (just names and 4-digit codes), so these rules can't
+// tell family members apart. What they do: only allow well-formed profiles and
+// list items, keep profiles and codes from being changed after they're made,
+// and only let an item's text or claim change. Everything else is closed.
+// You can still edit or delete anything yourself from the Firebase console.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function validTitle(t) {
+      return t is string && t.size() > 0 && t.size() <= 200;
+    }
+
+    match /users/{userId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['name', 'pin'])
+        && request.resource.data.name is string
+        && request.resource.data.name.size() > 0
+        && request.resource.data.name.size() <= 30
+        && request.resource.data.pin is string
+        && request.resource.data.pin.matches('^[0-9]{4}$');
+      allow update, delete: if false;
+    }
+
+    match /gifts/{giftId} {
+      allow read: if true;
+      allow create: if request.resource.data.keys().hasOnly(['ownerId', 'title', 'addedBy', 'isSurprise', 'claimedBy', 'createdAt'])
+        && validTitle(request.resource.data.title)
+        && request.resource.data.isSurprise is bool
+        && request.resource.data.createdAt is number
+        && exists(/databases/$(database)/documents/users/$(request.resource.data.ownerId))
+        && exists(/databases/$(database)/documents/users/$(request.resource.data.addedBy));
+      allow update: if request.resource.data.diff(resource.data).affectedKeys().hasOnly(['claimedBy', 'title'])
+        && validTitle(request.resource.data.title);
+      allow delete: if true;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
